@@ -1,0 +1,11 @@
+destination,distance_km,rating,popularity,score
+Mysore,150,4.7,89,0.8229
+Goa,560,4.8,94,0.795
+Coorg,270,4.7,88,0.7414
+Ooty,280,4.6,86,0.6236
+Hampi,340,4.6,81,0.4864
+Pondicherry,330,4.5,83,0.4643
+Chennai,350,4.3,85,0.3571
+Kochi,560,4.5,82,0.3279
+Mahabalipuram,350,4.4,80,0.32
+Mumbai,850,4.5,87,0.29
